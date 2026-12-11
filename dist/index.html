@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1e48e8" />
+    <meta
+      name="description"
+      content="Prajna — Unified static study library for UPSC Civil Services, RBI Grade B, and SBI/IBPS/RRB Banking examinations."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>Prajna — Unified GS, RBI Grade B &amp; Banking Prep</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('prajna-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || ((!saved || saved === 'system') && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index--b_Mzf4c.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-BjohOkPd.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Bt_KU4Nj.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body class="bg-paper-light text-slate-900 dark:bg-paper-dark dark:text-slate-100 antialiased selection:bg-amber-200 dark:selection:bg-amber-700/60">
+    <div id="root"></div>
+  </body>
+</html>

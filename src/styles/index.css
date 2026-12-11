@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  :focus-visible {
+    outline: 2px solid #1e48e8;
+    outline-offset: 2px;
+  }
+
+  html.dark :focus-visible {
+    outline-color: #5991ff;
+  }
+}
+
+.reading-prose {
+  max-width: 72ch;
+  line-height: 1.75;
+}
+
+.reading-prose-sm {
+  font-size: 0.95rem;
+}
+
+.reading-prose-md {
+  font-size: 1.0625rem;
+}
+
+.reading-prose-lg {
+  font-size: 1.1875rem;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
